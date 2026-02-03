@@ -371,26 +371,4 @@ whatsapp-lead-bot/
 - Check SECRET_KEY is set
 - Verify session timeout settings
 
-## 📄 License
 
-MIT License - feel free to use for personal or commercial projects.
-
-## 🤝 Contributing
-
-Contributions welcome! Please feel free to submit a Pull Request.
-
-## 📞 Support
-
-For issues and questions:
-- Open an issue on GitHub
-- Email: your.email@example.com
-
-## 🙏 Acknowledgments
-
-- Built with Flask and Twilio
-- Bootstrap for UI
-- Icons by Bootstrap Icons
-
----
-
-Made with ❤️ for automated lead collection
